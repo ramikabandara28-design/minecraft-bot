@@ -18,7 +18,7 @@ const bot = mineflayer.createBot({
     host: 'asmx.aternos.me', // ඔබේ Aternos සර්වර් ලිපිනය
     port: 25565,             // සාමාන්‍ය Minecraft පෝට් එක
     version: false,          // ඔටෝ වර්ෂන් ඩිடெක්ට් කිරීමට
-    username: 'AternosKeeper' // බොට්ගේ නම
+    username: 'ghost' // බොට්ගේ නම
 });
 
 bot.on('spawn', () => {
